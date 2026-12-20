@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mat binary
+
+# Preserve the exact bytes and original line endings of all seven files.
+Legacy/*.m -text !eol
