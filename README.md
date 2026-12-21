@@ -51,7 +51,7 @@ Both scores are $(3+1+3)/10=0.70$ here. Splitting one class into several pure cl
 $$
 I(Y;Z)=\sum_{G_{ij}>0}\frac{G_{ij}}{n}
 \log_2\frac{nG_{ij}}{a_i b_j},\qquad
-\mathrm{NMI}=\frac{I(Y;Z)}{\max\{H(Y),H(Z)\}}.
+\mathrm{NMI}=\frac{I(Y;Z)}{\max\lbrace H(Y),H(Z)\rbrace}.
 $$
 
 **ARI and F1S.** A group of size $s$ contains $\binom{s}{2}=s(s-1)/2$ unordered pairs. Apply this identity to the cells and margins to avoid enumerating sample pairs.
