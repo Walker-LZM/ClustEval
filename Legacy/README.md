@@ -17,7 +17,7 @@ We thank Deng Cai, Niclas Börlin, Chris McComb and Yifeng Li for their contribu
 | [`purity.m`](purity.m) | Yifeng Li, copyright 2012. The file specifies GPL version 3 or later. See [COPYING](COPYING) for the full GPLv3 text. |
 | [`f1score.m`](f1score.m) | No author or license notice in the archived file |
 
-**The [MIT License](../LICENSE) excludes this entire directory.** Each file remains subject to its original terms. The archived copies of `bestMap.m` and `MutualInfo.m` contain no explicit redistribution grant. Verify the applicable permissions before redistributing the original files.
+**The [MIT License](https://opensource.org/license/mit) excludes this entire directory.** Each file remains subject to its original terms. The archived copies of `bestMap.m` and `MutualInfo.m` contain no explicit redistribution grant. Verify the applicable permissions before redistributing the original files.
 
 <details>
 <summary>BSD 2-Clause License for hungarian.m</summary>
