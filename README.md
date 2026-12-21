@@ -108,4 +108,4 @@ Use `scores = compare_versions()` to skip timing, or `[scores,timings] = compare
 
 Copyright (c) 2026 Zhoumin Lu.
 
-The [MIT License](LICENSE) applies only to [ClustEval.m](ClustEval.m) and [compare_versions.m](compare_versions.m) in the repository root. The seven original functions retain their own notices and terms. See [Legacy/README.md](Legacy/README.md) for attribution and license details.
+The [MIT License](https://opensource.org/license/mit) applies only to [ClustEval.m](ClustEval.m) and [compare_versions.m](compare_versions.m) in the repository root. The seven original functions retain their own notices and terms. See [Legacy/README.md](Legacy/README.md) for attribution and license details.

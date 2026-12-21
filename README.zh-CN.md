@@ -110,4 +110,4 @@ compare_versions
 
 Copyright (c) 2026 Zhoumin Lu。
 
-[MIT 许可](LICENSE)仅适用于根目录下的 [ClustEval.m](ClustEval.m) 和 [compare_versions.m](compare_versions.m)。旧版七个函数保留各自的原始署名、版权声明和许可条款，详见 [Legacy/README.md](Legacy/README.md)。
+[MIT 许可](https://opensource.org/license/mit)仅适用于根目录下的 [ClustEval.m](ClustEval.m) 和 [compare_versions.m](compare_versions.m)。旧版七个函数保留各自的原始署名、版权声明和许可条款，详见 [Legacy/README.md](Legacy/README.md)。
